@@ -15,26 +15,13 @@ A Python-based **OSINT & Privacy** tool that extracts hidden **EXIF metadata** (
 - `Pillow`
 
 Install dependencies:
-bash
+
 pip install Pillow
-🚀 Installation & Usage
-Clone the repository:
 
-Bash
-git https://github.com/hackshot12Mr/OSINT-Image-Metadata-Extractor-Cleaner.git
+git clone https://github.com/hackshot12Mr/OSINT-Image-Metadata-Extractor-Cleaner.git
 cd osint-metadata-tool
-Run the tool:
-
-Bash
 python metadata_tool.py
-Choose an option:
 
-1 — Extract metadata (with an option to save the report as .json).
-
-2 — Clean metadata (creates a stripped copy prefixed with clean_).
-
-📸 Example Output
-Plaintext
 === Metadata Extractor ===
 
 1. Extract metadata
@@ -54,6 +41,8 @@ Google Maps: [https://www.google.com/maps?q=36.8065,10.1815](https://www.google.
 ------------------------------------------------------------
 voulez-vous sauvegarder le rapport en json (y/n): y
 le rapport est sauvegarde dans metadata_photo_20261130_102000.json
+
+
 ⚠️ Legal Disclaimer
 This tool is intended for educational purposes, personal privacy protection, and authorized OSINT research only. Always respect privacy laws and obtain permission before analyzing third-party data.
 
