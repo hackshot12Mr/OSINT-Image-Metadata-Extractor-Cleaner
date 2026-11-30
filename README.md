@@ -15,13 +15,13 @@ A Python-based **OSINT & Privacy** tool that extracts hidden **EXIF metadata** (
 - `Pillow`
 
 Install dependencies:
-```bash
+bash
 pip install Pillow
 🚀 Installation & Usage
 Clone the repository:
 
 Bash
-git clone [https://github.com/](https://github.com/)<your-username>/osint-metadata-tool.git
+git https://github.com/hackshot12Mr/OSINT-Image-Metadata-Extractor-Cleaner.git
 cd osint-metadata-tool
 Run the tool:
 
